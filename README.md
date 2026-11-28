@@ -1,4 +1,4 @@
-# AI-Powered Enterprise Decision System — Consulting Analytics Platform____
+# AI-Powered Enterprise Decision System — Consulting Analytics Platform_
 
 **Lead Author & Researcher:** EDULAKANTI ABHISHEK 
 **Institution:** Faculty of Science & Technology (FST), The ICFAI Foundation for Higher Education, Hyderabad  
